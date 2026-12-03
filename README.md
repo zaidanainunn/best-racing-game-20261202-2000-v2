@@ -1,6 +1,6 @@
 # SENJA HARBOR GP: HARBOR CHAMPIONSHIP
 
-[![SENJA HARBOR GP](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Rank](https://make.fun/badge/best-racing-game-20261202-2000/zaidanainunn/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Reward](https://make.fun/badge/best-racing-game-20261202-2000/zaidanainunn/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![SENJA HARBOR GP](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Rank](https://make.fun/badge/best-racing-game-20261202-2000/zaidanainunn/best-racing-game-20261202-2000-v2/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Reward](https://make.fun/badge/best-racing-game-20261202-2000/zaidanainunn/best-racing-game-20261202-2000-v2/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 Built for [best-racing-game-20261202-2000](https://make.fun/bounty/best-racing-game-20261202-2000) — a pseudo-3D harbor-circuit racer at dusk in the rain. Wet asphalt reflecting magenta neon, container cranes, a lighthouse beam, and a purple-orange dusk sky.
 
